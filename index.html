@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport"
+ content="width=device-width, initial-scale=1">
+<title>AWP Practical</title>
+</head>
+<body >
+<h2>Area of Triangle</h2>
+<input id="b" type="number" placeholder="Base">
+<input id="h" type="number" placeholder="Height">
+<button onclick="calculate()">Calculate</button>
+<p id="result"></p>
+<script>
+const b = document.getElementById("b");
+const h = document.getElementById("h");
+const result = document.getElementById("result");
+function calculate() {
+ const base = Number(b.value);
+ const height = Number(h.value);
+ if (!b.value || !h.value || base <= 0 || height <= 0)
+ result.textContent = "Enter positive values";
+ else result.textContent = "Area = " + base*height/2;
+}
+</script>
+</body>
+</html>
